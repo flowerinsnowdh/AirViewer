@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "air-viewer",
+	"version": "${version}",
+	"name": "Air Viewer",
+	"authors": [
+		"flowerinsnow"
+	],
+	"contact": {
+		"sources": "https://github.com/flowerinsnowdh/airviewer",
+		"issues": "https://github.com/flowerinsnowdh/AirViewer/issues"
+	},
+	"icon": "assets/air-viewer/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"cn.flowerinsnow.airviewer.AirViewer"
+		]
+	},
+	"mixins": [
+		"airviewer.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.16.13",
+		"minecraft": ">=1.21.6 <=1.21.8",
+		"java": ">=21",
+		"fabric-api": ">=0.127.0"
+	}
+}

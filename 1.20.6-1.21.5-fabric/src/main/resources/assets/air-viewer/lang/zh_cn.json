@@ -1,0 +1,6 @@
+{
+    "air-viewer.key-binding.category": "Air Viewer",
+    "air-viewer.key-binding.toggle-show-barriers": "开关显示屏障",
+    "air-viewer.show-barriers.enable": "屏障已被标记为显形，按下 F3+A 来立即重新加载它们。",
+    "air-viewer.show-barriers.disable": "屏障已被标记为隐形，按下 F3+A 来立即重新加载它们。"
+}

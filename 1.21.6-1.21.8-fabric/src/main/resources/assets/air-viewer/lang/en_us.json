@@ -1,0 +1,6 @@
+{
+    "air-viewer.key-binding.category": "Air Viewer",
+    "air-viewer.key-binding.toggle-show-barriers": "Toggle show barriers",
+    "air-viewer.show-barriers.enable": "Barriers are flag as visible, press F3+A to reload them immediately.",
+    "air-viewer.show-barriers.disable": "Barriers are flag as invisible, press F3+A to reload them immediately."
+}
